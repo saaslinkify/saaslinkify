@@ -1,16 +1,17 @@
-## Hi there 👋
+# SaaSLinkify
 
-<!--
-**saaslinkify/saaslinkify** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SaaSLinkify is a link building agency for SaaS companies. We help SaaS brands earn high-quality backlinks, build authority and grow organic traffic, so they rank better in Google and show up in AI search.
 
-Here are some ideas to get you started:
+## What we do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+SaaS link building, guest posting, link insertions, digital PR, brand mentions, resource link building and custom outreach. We also offer white label link building for SEO agencies.
+
+## Find us online
+
+Website: https://saaslinkify.com/
+
+Blog: https://saaslinkify.com/blog
+
+LinkedIn: https://www.linkedin.com/company/saaslinkify
+
+Contact: info@saaslinkify.com
